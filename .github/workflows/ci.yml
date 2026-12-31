@@ -36,7 +36,7 @@ jobs:
       - run: bash scripts/check-format.sh
       # unsafeptr is off: COM objects and low-level hooks get pointers from Windows as uintptr.
       - run: go vet -unsafeptr=false ./...
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version: v2.15.0
       - run: go mod tidy -diff
